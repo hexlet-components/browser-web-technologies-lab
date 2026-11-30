@@ -9,6 +9,16 @@ local fast = new Mapping<String, Step> {
   ["rumdl"] = Builtins.rumdl
   ["typos"] = Builtins.typos
   ["jactionlint"] = Builtins.jactionlint
+  ["oxlint"] {
+    glob = List("**/*.js")
+    check = "oxlint {{files}}"
+    fix = "oxlint --fix {{files}}"
+  }
+  ["oxfmt"] {
+    glob = List("**/*.js", "**/*.json")
+    check = "oxfmt --check {{files}}"
+    fix = "oxfmt {{files}}"
+  }
 }
 
 local all = (fast) {

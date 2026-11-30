@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Мастерская — каталог услуг</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <img src="/logo.svg" alt="Мастерская" />
+      <div>
+        <a href="/">Мастерская</a>
+        <p>Готовый сайт для исследования в браузере</p>
+      </div>
+    </header>
+    <main>
+      <nav>
+        <a href="/">Каталог</a><a href="/alternate">Вторая страница</a
+        ><a href="/loaders">Загрузка скриптов</a
+        ><a href="/lifecycle">Готовность документа</a
+        ><a href="/security">Безопасность</a
+        ><a href="/iframe">Внешняя страница</a
+        ><a href="/network">Сетевые запросы</a><a href="/quiz">Марквиз</a>
+      </nav>
+      <p>Готовый сайт • каталог услуг</p>
+      <h1>Услуги для вашего сайта</h1>
+      <p class="lead">
+        Выберите услугу и исследуйте, как устроены её описание, кнопка и данные.
+        Скрипт дополнения находится в файле integration.js.
+      </p>
+      <section id="services" class="cards">
+        <article class="service" data-service-id="audit" data-price="5000">
+          <h2 class="service-title">Аудит сайта</h2>
+          <p>Находим причины, по которым страница мешает посетителям.</p>
+          <div class="service-price">5 000 ₽</div>
+          <button class="select-service" type="button" data-service-id="audit">
+            <span>Выбрать</span>
+          </button>
+        </article>
+        <article
+          class="service"
+          data-service-id="integration"
+          data-price="8000"
+        >
+          <h2 class="service-title">Подключение сервиса</h2>
+          <p>Соединяем готовый сайт с полезными внешними инструментами.</p>
+          <div class="service-price">8 000 ₽</div>
+          <button
+            class="select-service"
+            type="button"
+            data-service-id="integration"
+          >
+            <span>Выбрать</span>
+          </button>
+        </article>
+        <article class="service" data-service-id="support" data-price="3000">
+          <h2 class="service-title">Поддержка сайта</h2>
+          <p>Проверяем работу сайта после изменений.</p>
+          <div class="service-price">3 000 ₽</div>
+          <button
+            class="select-service"
+            type="button"
+            data-service-id="support"
+          >
+            <span>Выбрать</span>
+          </button>
+        </article>
+      </section>
+      <section class="panel">
+        <h2>Проверка состояния</h2>
+        <p id="selected-service">Услуга не выбрана</p>
+        <label for="contact-name">Ваше имя</label
+        ><input id="contact-name" name="contact_name" value="Гость" />
+        <p id="integration-status" class="status is-hidden" role="status">
+          Интеграция не подключена
+        </p>
+      </section>
+      <footer>
+        Учебный локальный комплект. Данные вымышлены. Имитаторы и реальные
+        сервисы подписаны отдельно.
+      </footer>
+    </main>
+    <script src="/site.js"></script>
+    <script src="/integration.js"></script>
+  </body>
+</html>
